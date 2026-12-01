@@ -26,7 +26,8 @@ SECRET_KEY = 'django-insecure-4f6uyj2#6^v@_1qxt*tw7ejj!u!8t(&jr1f*igxybz6z46iz9p
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", "christiansilva.pythonanywhere.com", "*"]
+
 
 
 # Application definition
@@ -61,7 +62,8 @@ ROOT_URLCONF = 'bookstore.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [os.path.join(BASE_DIR, 'bookstore', 'templates')],
+
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
